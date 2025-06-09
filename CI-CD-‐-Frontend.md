@@ -27,3 +27,7 @@ npm run build
 ## Benefits:
 * Zero-config deployment
 * Rollbacks are available through Vercel dashboard
+* Vercel dashboard shows real-time build and deployment status
+
+## Notes
+Make sure environment variables are correctly set in the Vercel dashboard under Project Settings > Environment Variables.
