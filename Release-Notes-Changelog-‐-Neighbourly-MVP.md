@@ -9,6 +9,8 @@
 - About Us Page
 - Favorites page (view and search saved listings)
 
+---
+
 #### Backend
 - API Endpoints:
   - `POST /listings`
@@ -20,10 +22,14 @@
 - PostgreSQL database setup via TypeORM
 - Integration with Strapi for dynamic content
 
+---
+
 #### CMS (Strapi)
 - Run POC for Strapi
 - Setup local instance for Neighbourly
 - Defined content types for site content management
+
+---
 
 #### CI/CD & Hosting
 - Frontend hosted on Vercel with CI/CD triggered on push to `main`
@@ -33,7 +39,7 @@
 
 ---
 
-### Fixes & Improvements
+#### Fixes & Improvements
 - Addressed review feedback 
 - Refactored frontend code to avoid code redundancy
 - Refactored backend code for cleaner API handling
@@ -41,7 +47,7 @@
 
 ---
 
-### Documentation
+#### Documentation
 - MVP feature finalisation
 - API documentation
 - Developer handoff documents using DeepWiki
@@ -50,6 +56,6 @@
 
 ---
 
-### Known Issues
+#### Known Issues
 - No authentication layer implemented
 - Preview listings sorting is under development (Good to have feature, NON MVP)
