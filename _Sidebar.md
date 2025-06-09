@@ -1,4 +1,5 @@
-# [Getting Started](./Getting-Started)
+# Getting Started
+- [Overview](./Overview)
 
 ## [Application Architecture](./Application-Architecture)
 - [Routing and Pages](./Routing-and-Pages)
