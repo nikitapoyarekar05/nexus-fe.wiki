@@ -4,7 +4,6 @@
 - [Routing and Pages](./Routing-and-Pages)
 - [Component System](./Component-System)
 - [Data Management and APIs](./Data-Management-and-APIs)
-- [.env](./env)
 
 ## Core Features
 - [Property Listings and Search](./Property-Listings-and-Search)
