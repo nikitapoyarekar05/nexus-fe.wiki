@@ -1,5 +1,3 @@
-# Contributing Guidelines
-
 ## Getting Started
 
 1. Fork and clone the repo
